@@ -1,0 +1,36 @@
+{
+    
+
+
+
+
+     "update": {
+        "user": {
+            "name": "Steve Jobs",
+            "email": "stevejobs@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Construir SO da NEXT",
+                "tags": [
+                    "teias",
+                    "aranha",
+                    "work"
+                ]
+            }
+        
+    },
+     "not_found": {
+        "user": {
+            "name": "Bruce Silva",
+            "email": "silva@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Primeiro computador da apple"
+            }
+        
+    }
+}

@@ -1,0 +1,36 @@
+{
+    
+
+
+
+
+     "remove": {
+        "user": {
+            "name": "Peter Parker",
+            "email": "peter@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Construir o Lança Teias",
+                "tags": [
+                    "teias",
+                    "aranha",
+                    "work"
+                ]
+            }
+        
+    },
+     "not_found": {
+        "user": {
+            "name": "Bruce Wayne",
+            "email": "batman@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Nova Armadura"
+            }
+        
+    }
+}

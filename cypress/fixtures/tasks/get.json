@@ -1,0 +1,59 @@
+{
+    "list": {
+        "user": {
+            "name": "naruto",
+            "email": "naruto@email.com",
+            "password": "123456"
+        },
+        "tasks": [
+            {
+                "name": "Estud4r javascript",
+                "tags": []
+            },
+            {
+                "name": "Estud4r typescript",
+                "tags": [
+                    "cypress",
+                    "udemy"
+                ]
+            },
+            {
+                "name": "Estud4r inglês",
+                "tags": []
+            }
+        ]
+    },
+
+
+
+
+     "unique": {
+        "user": {
+            "name": "tony stark",
+            "email": "tony@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Construir a Mark87",
+                "tags": [
+                    "ark",
+                    "nanotech",
+                    "friday"
+                ]
+            }
+        
+    },
+     "not_found": {
+        "user": {
+            "name": "Bruce Banner",
+            "email": "ulk@stark.com",
+            "password": "123456"
+        },
+        "task": 
+            {
+                "name": "Construir uma máquina de radiação gama"
+            }
+        
+    }
+}

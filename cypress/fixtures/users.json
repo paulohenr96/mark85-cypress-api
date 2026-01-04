@@ -1,0 +1,34 @@
+{
+    "login":{
+        
+        "name": "Jennifer Aniston",
+        "email": "jennifer@outlook.com",
+        "password": "pwd123"
+    },
+
+    "inv_pass":{
+        "email": "pauloqa1@outlook.com",
+        "password": "pwd12356"
+    },
+    "email_404":{
+        "email": "404@outlook.com",
+        "password": "pwd12356"
+    },
+    "create":{
+        "name":"Paulo henrique",
+        "email": "pauloqa1@outlook.com",
+        "password": "pwd123"
+    },
+
+     "dup_email":{
+        "name":"Claudio",
+        "email": "claudio@outlook.com",
+        "password": "pwd123"
+    },
+     "required":{
+        "name":"Fernando",
+        "email": "fernando@outlook.com",
+        "password": "pwd123"
+    }
+
+}
